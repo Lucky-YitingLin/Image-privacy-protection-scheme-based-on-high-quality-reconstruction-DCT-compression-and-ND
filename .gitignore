@@ -1,0 +1,26 @@
+# Python bytecode, virtual environments, and packaging outputs.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Locally generated ciphertext metadata and private key files.
+*.png.json
+*.bmp.json
+*.tif.json
+*.tiff.json
+key.json
+*.key.json
+
+# Local analysis/build artifacts and editor state.
+tmp/
+.coverage
+htmlcov/
+coverage.xml
+.ruff_cache/
+.mypy_cache/
+.idea/
+.vscode/

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "PaperCrypt: Direct-encryption reproduction of Lin et al. (ESWA 2024)"
+message: "If you use this reproduction, please cite the original paper."
+type: software
+version: 0.2.0
+abstract: "Research reproduction of the direct RGB encryption stages in Lin et al. (2024)."
+license: "Apache-2.0"
+authors:
+  - name: "PaperCrypt contributors"
+repository-code: "https://github.com/Lucky-YitingLin/Image-privacy-protection-scheme-based-on-high-quality-reconstruction-DCT-compression-and-ND"
+references:
+  - type: article
+    title: "Image privacy protection scheme based on high-quality reconstruction DCT compression and nonlinear dynamics"
+    authors:
+      - family-names: Lin
+        given-names: Yiting
+      - family-names: Xie
+        given-names: Zhiyu
+      - family-names: Chen
+        given-names: Tingting
+      - family-names: Cheng
+        given-names: Xiyuan
+      - family-names: Wen
+        given-names: Heping
+    journal: "Expert Systems with Applications"
+    volume: 257
+    year: 2024
+    doi: "10.1016/j.eswa.2024.124891"
